@@ -1,0 +1,114 @@
+body {
+    background: linear-gradient(135deg, #74b9ff, #a29bfe);
+    font-family: Poppins, sans-serif;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background: rgba(255,255,255,0.9);
+}
+
+/* Common pill button style */
+.nav-btn {
+    padding: 12px 28px;
+    border-radius: 50px;
+    background: #73858c;
+    color: #2d3436;
+    font-weight: 600;
+    text-decoration: none;
+    box-shadow: 
+        0 8px 20px rgba(0, 0, 0, 0.08),
+        inset 0 2px 4px rgba(255,255,255,0.8);
+    transition: all 0.3s ease;
+}
+
+/* Hover effect */
+.nav-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 
+        0 12px 25px rgba(0, 0, 0, 0.15),
+        inset 0 2px 4px rgba(255,255,255,0.9);
+}
+
+/* Logout button (red tone) */
+.nav-btn.logout {
+    background: #ffecec;
+    color: #d63031;
+}
+
+.nav-btn.logout:hover {
+    background: #ffd6d6;
+}
+
+
+.page-title {
+    text-align: center;
+    margin: 30px 0;
+}
+
+.checkout-container {
+    width: 70%;
+    margin: auto;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+}
+
+.section {
+    margin-bottom: 30px;
+}
+
+.section h3 {
+    margin-bottom: 15px;
+    color: #0984e3;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 12px;
+    border: 1px solid #ddd;
+    text-align: center;
+}
+
+th {
+    background: #0984e3;
+    color: white;
+}
+
+.total-row {
+    background: #f1f2f6;
+}
+
+.action {
+    text-align: center;
+}
+
+button {
+    padding: 12px 30px;
+    background: #28a745;
+    color: white;
+    font-size: 16px;
+    border-radius: 30px;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #218838;
+}

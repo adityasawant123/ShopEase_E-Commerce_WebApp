@@ -1,0 +1,198 @@
+@charset "UTF-8";
+
+/* --------------------------------------------------
+   Global Reset + Base
+-------------------------------------------------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #e3f2fd, #dfe6ff);
+    min-height: 100vh;
+    color: #2d3436;
+}
+
+/* Smooth animations everywhere */
+:root {
+    --transition: 0.3s ease;
+}
+
+/* --------------------------------------------------
+   Header (Glassmorphism)
+-------------------------------------------------- */
+header {
+    position: sticky;
+    top: 0;
+    z-index: 200;
+    backdrop-filter: blur(12px);
+    background: rgba(255, 255, 255, 0.75);
+    padding: 18px 60px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Title */
+.site-title {
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: #1e272e;
+}
+
+/* Buttons Shared Style */
+.cart-btn, 
+.logout-btn {
+    padding: 10px 24px;
+    border-radius: 40px;
+    font-weight: 600;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    border: none;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    transition: var(--transition);
+}
+
+/* Cart Button (Yellow) */
+.cart-btn {
+    background: linear-gradient(135deg, #ffdd59, #ffa801);
+    color: #2d3436;
+}
+.cart-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 16px rgba(255,168,1,0.45);
+}
+
+/* Logout Button (Red) */
+.logout-btn {
+    background: linear-gradient(135deg, #ff7675, #d63031);
+    color: #fff;
+}
+.logout-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 16px rgba(214,48,49,0.45);
+}
+
+/* --------------------------------------------------
+   Product Grid
+-------------------------------------------------- */
+.product-container {
+    padding: 60px 80px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 40px;
+}
+
+/* --------------------------------------------------
+   Product Card (Modern glass card)
+-------------------------------------------------- */
+.product-card {
+    background: rgba(255, 255, 255, 0.65);
+    border-radius: 18px;
+    padding-bottom: 20px;
+    overflow: hidden;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+    transition: var(--transition);
+    border: 1px solid rgba(255,255,255,0.5);
+}
+
+.product-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.18);
+}
+
+/* Image */
+.product-card img {
+    width: 100%;
+    height: auto;
+    max-height: 260px;
+    object-fit: contain;
+    padding: 12px;
+    background: white;
+}
+
+.product-card:hover img {
+    transform: scale(1.04);
+}
+
+/* Product Details */
+.product-details {
+    padding: 22px;
+    text-align: center;
+}
+
+.product-details h3 {
+    font-size: 1.35rem;
+    color: #1e90ff;
+    margin-bottom: 8px;
+    font-weight: 700;
+}
+
+.desc {
+    font-size: 0.95rem;
+    color: #636e72;
+    margin-bottom: 12px;
+}
+
+.price {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #00b894;
+    margin-bottom: 18px;
+}
+
+/* Add to Cart Button */
+.btn-add {
+    background: linear-gradient(135deg, #00b894, #00cec9);
+    color: white;
+    border: none;
+    padding: 11px 26px;
+    border-radius: 30px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: var(--transition);
+    box-shadow: 0 4px 12px rgba(0,100,120,0.35);
+}
+
+.btn-add:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0,206,201,0.45);
+}
+
+/* --------------------------------------------------
+   No Products
+-------------------------------------------------- */
+.no-products {
+    grid-column: 1 / -1;
+    text-align: center;
+    font-size: 1.4rem;
+    color: #2d3436;
+    margin-top: 50px;
+    font-weight: 600;
+}
+
+/* --------------------------------------------------
+   Footer
+-------------------------------------------------- */
+footer {
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(8px);
+    padding: 18px;
+    text-align: center;
+    color: #555;
+    font-size: 0.95rem;
+    border-top: 1px solid rgba(0,0,0,0.1);
+    margin-top: 40px;
+}
